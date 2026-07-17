@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animal Fact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/animals">Animals</a>
+    <a href="/guess">Guess Game</a>
+    <a href="/contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<h1>Random Animal Fact</h1>
+
+<p>{{ fact }}</p>
+
+<a class="button" href="/fact">Another Fact</a>
+
+</div>
+
+</body>
+</html>
