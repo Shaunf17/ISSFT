@@ -25,3 +25,16 @@ print(fruits)
 # We can find the length of a list
 
 print(len(fruits))
+
+
+# List of lists
+matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+print(matrix[0])       # Print the first row
+print(matrix[1][2])    # Print the third item of the second row
+
+
+options = {
+    "new_option": ["m", "n", "o"]
+}
+
+print(options["new_option"][1])
